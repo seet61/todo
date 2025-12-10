@@ -1,4 +1,4 @@
-defmodule TodoServerTest do
+defmodule Todo.ServerTest do
   use ExUnit.Case
   alias Todo.Server
 
